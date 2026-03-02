@@ -1,0 +1,21 @@
+.app {
+margin: 550px;
+  padding: 20px;
+  min-height: 100vh;
+  transition: 0.3s;
+  margin-top: auto;
+}
+
+.app.light {
+  background: #ffffff;
+  color: #000000;
+}
+
+.app.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+button {
+  margin: 5px;
+}
